@@ -1,0 +1,8 @@
+.invoice-paper { padding: 40px; max-width: 860px; margin: 0 auto; }
+.inv-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 32px; }
+.inv-meta { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.inv-meta-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 4px; }
+.inv-totals { max-width: 280px; margin-left: auto; }
+.inv-total-row { display: flex; justify-content: space-between; font-size: 14px; padding: 5px 0; color: var(--text-secondary); }
+.inv-total-row.total { font-weight: 700; font-size: 16px; color: var(--text); }
+.inv-footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 4px; }

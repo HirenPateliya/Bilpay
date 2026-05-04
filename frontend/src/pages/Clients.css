@@ -1,0 +1,11 @@
+.clients-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap:20px; }
+.client-card { padding:20px; transition:transform 0.2s,box-shadow 0.2s; }
+.client-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-md); }
+.client-card-top { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:14px; }
+.client-name { font-size:16px; font-weight:700; color:var(--text); }
+.client-company { font-size:13px; color:var(--text-muted); margin-top:2px; margin-bottom:10px; }
+.client-contact { display:flex; flex-direction:column; gap:5px; }
+.client-contact span { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-secondary); }
+.client-stats { display:flex; justify-content:space-between; }
+.cstat-val { font-size:15px; font-weight:700; color:var(--text); text-align:center; }
+.cstat-label { font-size:11px; color:var(--text-muted); text-align:center; margin-top:2px; }
